@@ -1,0 +1,19 @@
+package ni.edu.uam.inventariopulperia;
+
+import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+
+import java.io.IOException;
+
+public class InventarioApplication extends Application {
+    @Override
+    public void start(Stage stage) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(InventarioApplication.class.getResource("inventario-view.fxml"));
+        Scene scene = new Scene(fxmlLoader.load(), 520, 460);
+        stage.setTitle("Inventario de pulperia");
+        stage.setScene(scene);
+        stage.show();
+    }
+}
