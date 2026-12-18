@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="526.0" prefWidth="439.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ejercicio1.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Label text="Ingrese un numero" textFill="#6635ee">
+      <font>
+         <Font size="18.0" />
+      </font></Label>
+   <TextField fx:id="txtNumber" />
+    <Button fx:id="btnAdd" text="Agregar" onAction="#onAddButtonClick"/>
+   <Label fx:id="lblMax" text="Max" />
+   <Label fx:id="lblMin" text="Min" />
+   <Label fx:id="lblAvg" text="Avg" />
+   <Label fx:id="lblSum" text="Suma" />
+   <Label fx:id="lblEven" text="Pares" />
+   <Label fx:id="lblOdd" text="Impares" />
+
+</VBox>
