@@ -65,10 +65,7 @@ public class PacientController {
     @FXML
     private void initialize() {
         cbSex.getItems().setAll(Sexo.values());
-<<<<<<< Updated upstream
         configureDatePicker();
-=======
->>>>>>> Stashed changes
         configureTable();
         configureValidation();
         validarDatos();
@@ -252,21 +249,6 @@ public class PacientController {
 
     private void refreshPacientList() {
         tblPacients.getItems().setAll(pacients.listarPacientes());
-<<<<<<< Updated upstream
-=======
-    }
-
-    private String formatSickStatus(Patient pacient) {
-        return pacient.isSick() ? "ENFERMO" : "NO ENFERMO";
-    }
-
-    private String formatBirthDate(Patient pacient) {
-        if (pacient.getBirthDate() == null) {
-            return "";
-        }
-
-        return new SimpleDateFormat("dd/MM/yyyy").format(pacient.getBirthDate());
->>>>>>> Stashed changes
     }
 
     private void clearForm() {
