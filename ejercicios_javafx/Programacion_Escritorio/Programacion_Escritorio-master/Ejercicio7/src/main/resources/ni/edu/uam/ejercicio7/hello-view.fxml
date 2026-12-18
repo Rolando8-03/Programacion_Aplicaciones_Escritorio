@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ni.edu.uam.ejercicio7.HelloController">
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20"/>
+    </padding>
+
+    <Label text="Inventario de productos"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="txtNombre"
+               promptText="Nombre del producto"
+               maxWidth="350"/>
+
+    <HBox alignment="CENTER" spacing="10">
+        <TextField fx:id="txtPrecio" promptText="Precio"/>
+        <TextField fx:id="txtCantidad" promptText="Cantidad"/>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="8">
+        <Button text="Agregar" onAction="#agregarProducto"/>
+        <Button text="Buscar" onAction="#buscarProducto"/>
+        <Button text="Modificar cantidad" onAction="#modificarCantidad"/>
+        <Button text="Eliminar" onAction="#eliminarProducto"/>
+    </HBox>
+
+    <ListView fx:id="listaProductos"
+              prefHeight="230"
+              prefWidth="500"/>
+
+    <Button text="Calcular valor total" onAction="#calcularTotal"/>
+
+    <Label fx:id="lblTotal"
+           text="Valor total del inventario: C$ 0.00"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="lblMensaje" wrapText="true"/>
+</VBox>
