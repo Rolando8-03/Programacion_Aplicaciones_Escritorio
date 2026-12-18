@@ -1,0 +1,5 @@
+# Copiar este archivo como config/hibernate-local.properties.
+# Complete con credenciales exclusivas de su laboratorio.
+hibernate.connection.url=jdbc:postgresql://localhost:5432/gestionacademica?connectTimeout=5&socketTimeout=15
+hibernate.connection.username=usuario_laboratorio
+hibernate.connection.password=CAMBIE_ESTA_CLAVE

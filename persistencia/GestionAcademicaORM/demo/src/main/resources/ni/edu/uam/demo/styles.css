@@ -1,0 +1,69 @@
+.app-root {
+    -fx-background-color: #f4f7fb;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.header {
+    -fx-background-color: #173b67;
+}
+
+.title-label {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.subtitle-label {
+    -fx-text-fill: #d7e5f5;
+    -fx-font-size: 13px;
+}
+
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dce5ef;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.content {
+    -fx-background-color: #f4f7fb;
+}
+
+.section-title {
+    -fx-text-fill: #173b67;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.field-label {
+    -fx-text-fill: #4a5b70;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #2367a6;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1b5388;
+}
+
+.table-view,
+.route-card {
+    -fx-background-color: white;
+    -fx-border-color: #dce5ef;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.route-card {
+    -fx-padding: 14px;
+}
+
+.status-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2367a6;
+}
