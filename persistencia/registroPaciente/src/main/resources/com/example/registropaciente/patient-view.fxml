@@ -69,7 +69,6 @@
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-<<<<<<< Updated upstream
       <TableView fx:id="tblPacients" prefHeight="200.0" prefWidth="620.0">
          <columns>
             <TableColumn fx:id="colNames" prefWidth="120.0" text="Nombres" />
@@ -81,16 +80,6 @@
          <columnResizePolicy>
             <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
          </columnResizePolicy>
-=======
-      <TableView fx:id="tblPacients" prefHeight="190.0" prefWidth="680.0">
-         <columns>
-            <TableColumn fx:id="colNames" prefWidth="145.0" text="Nombres" />
-            <TableColumn fx:id="colSurnames" prefWidth="155.0" text="Apellidos" />
-            <TableColumn fx:id="colSex" prefWidth="105.0" text="Sexo" />
-            <TableColumn fx:id="colSick" prefWidth="110.0" text="Estado" />
-            <TableColumn fx:id="colBirthDate" prefWidth="135.0" text="Nacimiento" />
-         </columns>
->>>>>>> Stashed changes
       </TableView>
    </children>
    <padding>

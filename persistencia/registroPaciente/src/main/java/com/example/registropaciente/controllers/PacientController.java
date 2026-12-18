@@ -152,14 +152,6 @@ public class PacientController {
         dtPicker.valueProperty().addListener((observable, oldValue, newValue) -> validarDatos());
     }
 
-    private void configureTable() {
-        colNames.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getNames()));
-        colSurnames.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getSurnames()));
-        colSex.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getSex().toString()));
-        colSick.setCellValueFactory(cellData -> new SimpleStringProperty(formatSickStatus(cellData.getValue())));
-        colBirthDate.setCellValueFactory(cellData -> new SimpleStringProperty(formatBirthDate(cellData.getValue())));
-    }
-
     private void validarDatos(){
         btnAdd.setDisable(!allRequiredDataIsReady());
 
